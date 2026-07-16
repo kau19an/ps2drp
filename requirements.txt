@@ -1,0 +1,3 @@
+pycdlib>=1.14.0
+pypresence>=4.3.0
+requests>=2.31.0
